@@ -91,7 +91,50 @@
 __ALIGN_BEGIN static uint8_t CUSTOM_HID_ReportDesc_FS[USBD_CUSTOM_HID_REPORT_DESC_SIZE] __ALIGN_END =
 {
   /* USER CODE BEGIN 0 */
-  0x00,
+	    0x05, 0x01,                    // USAGE_PAGE (Generic Desktop)
+	    0x15, 0x00,                    // LOGICAL_MINIMUM (0)
+	    0x09, 0x04,                    // USAGE (Joystick)
+	    0xa1, 0x01,                    // COLLECTION (Application)
+	    0x05, 0x02,                    //   USAGE_PAGE (Simulation Controls)
+	    0x09, 0xbb,                    //   USAGE (Throttle)
+	    0x09, 0xbb,                    //   USAGE (Throttle)
+	    0x09, 0xc3,                    //   USAGE (Wing Flaps)
+	    0x15, 0x00,                    //   LOGICAL_MINIMUM (0)
+	    0x27, 0xFF, 0xFF, 0x00, 0x00,  //   LOGICAL_MAXIMUM (4095)
+	    0x75, 0x10,                    //   REPORT_SIZE (16)
+	    0x95, 0x03,                    //   REPORT_COUNT (3)
+	    0x81, 0x02,                    //   INPUT (Data,Var,Abs)
+	    0x05, 0x01,                    //   USAGE_PAGE (Generic Desktop)
+	    0x09, 0x01,                    //   USAGE (Pointer)
+	    0xa1, 0x00,                    //   COLLECTION (Physical)
+	    0x09, 0x30,                    //     USAGE (X)
+	    0x09, 0x31,                    //     USAGE (Y)
+	    0x95, 0x02,                    //     REPORT_COUNT (2)
+	    0x81, 0x02,                    //     INPUT (Data,Var,Abs)
+	    0xc0,                          //   END_COLLECTION
+	    0x05, 0x01,                    //   USAGE_PAGE (Generic Desktop)
+	    0x09, 0x32,                    //   USAGE (Z)
+	    0x95, 0x01,                    //   REPORT_COUNT (1)
+	    0x81, 0x02,                    //   INPUT (Data,Var,Abs)
+	    0x09, 0x39,                    //   USAGE (Hat switch)
+	    0x15, 0x01,                    //   LOGICAL_MINIMUM (1)
+	    0x25, 0x08,                    //   LOGICAL_MAXIMUM (8)
+	    0x35, 0x00,                    //   PHYSICAL_MINIMUM (0)
+	    0x46, 0x0e, 0x01,              //   PHYSICAL_MAXIMUM (270)
+	    0x65, 0x14,                    //   UNIT (Eng Rot:Angular Pos)
+	    0x75, 0x08,                    //   REPORT_SIZE (8)
+	    0x95, 0x01,                    //   REPORT_COUNT (1)
+	    0x81, 0x02,                    //   INPUT (Data,Var,Abs)
+	    0x05, 0x09,                    //   USAGE_PAGE (Button)
+	    0x19, 0x01,                    //   USAGE_MINIMUM (Button 1)
+	    0x29, 0x08,                    //   USAGE_MAXIMUM (Button 8)
+	    0x15, 0x00,                    //   LOGICAL_MINIMUM (0)
+	    0x25, 0x01,                    //   LOGICAL_MAXIMUM (1)
+	    0x75, 0x01,                    //   REPORT_SIZE (1)
+	    0x95, 0x08,                    //   REPORT_COUNT (8)
+	    0x55, 0x00,                    //   UNIT_EXPONENT (0)
+	    0x65, 0x00,                    //   UNIT (None)
+	    0x81, 0x02,                    //   INPUT (Data,Var,Abs)
   /* USER CODE END 0 */
   0xC0    /*     END_COLLECTION	             */
 };
@@ -111,7 +154,7 @@ __ALIGN_BEGIN static uint8_t CUSTOM_HID_ReportDesc_FS[USBD_CUSTOM_HID_REPORT_DES
 extern USBD_HandleTypeDef hUsbDeviceFS;
 
 /* USER CODE BEGIN EXPORTED_VARIABLES */
-
+volatile myInReportStruct DataToUSBhost;
 /* USER CODE END EXPORTED_VARIABLES */
 /**
   * @}
@@ -205,7 +248,27 @@ static int8_t USBD_CUSTOM_HID_SendReport_FS(uint8_t *report, uint16_t len)
 /* USER CODE END 7 */
 
 /* USER CODE BEGIN PRIVATE_FUNCTIONS_IMPLEMENTATION */
+#pragma pack(push, 1)
+void HID_REPORT_Init(void)
+{
+	  DataToUSBhost.ReportID = 1;
+	  DataToUSBhost.Throttle1 = 0x0FFF/2;
+	  DataToUSBhost.Throttle2 = 0x0FFF/2;
+	  DataToUSBhost.Flaps = 0x0FFF/2;
+	  DataToUSBhost.X_axis = 0x0FFF/2;
+	  DataToUSBhost.Y_axis = 0x0FFF/2;
+	  DataToUSBhost.Z_axis = 0x0FFF/2;
+	  DataToUSBhost.Hat = 0;
+	  DataToUSBhost.Buttons = 0;
+}
+#pragma pack(pop)
 
+void USB_Update(void)
+{
+
+	USBD_CUSTOM_HID_SendReport(&hUsbDeviceFS, (uint8_t *) &DataToUSBhost, sizeof(DataToUSBhost));
+
+}
 /* USER CODE END PRIVATE_FUNCTIONS_IMPLEMENTATION */
 /**
   * @}

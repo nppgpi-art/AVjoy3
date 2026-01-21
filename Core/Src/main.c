@@ -22,7 +22,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "usbd_custom_hid_if.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -32,7 +32,19 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
+#define ADC_CHANNELS_NUM  		7
+// Buttons defs
+#define BUTTON_ENTER   			1
+#define BUTTON_KILLSW  			2
+#define BUTTON_TOGGLE1  		4
+#define BUTTON_TOGGLE2_UP  		8
+#define BUTTON_TOGGLE2_DOWN  	16
+#define BUTTON_1  				32
 
+#define HAT_UP  				1
+#define HAT_RIGHT  				2
+#define HAT_DOWN  				4
+#define HAT_LEFT  				8
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -51,7 +63,14 @@ IWDG_HandleTypeDef hiwdg;
 SPI_HandleTypeDef hspi1;
 
 /* USER CODE BEGIN PV */
+//volatile myInReportStruct DataToUSBhost;
+volatile uint8_t adc_conv_done;
+volatile uint16_t adc_raw_data[ADC_CHANNELS_NUM] = {0,};
+volatile uint16_t adc_val[ADC_CHANNELS_NUM] = {0,};
 
+#define cs_set() HAL_GPIO_WritePin(GPIOA, GPIO_PIN_15, GPIO_PIN_RESET)
+#define cs_reset() HAL_GPIO_WritePin(GPIOA, GPIO_PIN_15, GPIO_PIN_SET)
+#define cs_strob() cs_reset();cs_set()
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -79,7 +98,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+	uint8_t spi1_transmit_buf[2];
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -104,10 +123,10 @@ int main(void)
   MX_ADC1_Init();
   MX_USB_DEVICE_Init();
   MX_IWDG_Init();
-  MX_SPI1_Init();
-  MX_I2C1_Init();
+//  MX_SPI1_Init();
+//  MX_I2C1_Init();
   /* USER CODE BEGIN 2 */
-
+HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -117,6 +136,89 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+  	// Button read
+	  if (HAL_GPIO_ReadPin(Killsw_GPIO_Port, Killsw_Pin) == GPIO_PIN_SET) {
+		  DataToUSBhost.Buttons |= BUTTON_KILLSW;
+	  }
+	  else {
+		  DataToUSBhost.Buttons &= ~BUTTON_KILLSW;
+	  }
+
+	  if (HAL_GPIO_ReadPin(Toggle1_GPIO_Port, Toggle1_Pin) == GPIO_PIN_SET) {
+		  DataToUSBhost.Buttons |= BUTTON_TOGGLE1;
+	  }
+	  else {
+		  DataToUSBhost.Buttons &= ~BUTTON_TOGGLE1;
+	  }
+
+	  if (HAL_GPIO_ReadPin(Toggle2_UP_GPIO_Port, Toggle2_UP_Pin) == GPIO_PIN_SET) {
+		  DataToUSBhost.Buttons |= BUTTON_TOGGLE2_UP;
+	  }
+	  else {
+		  DataToUSBhost.Buttons &= ~BUTTON_TOGGLE2_UP;
+	  }
+	  if (HAL_GPIO_ReadPin(Toggle2_DOWN_GPIO_Port, Toggle2_DOWN_Pin) == GPIO_PIN_SET) {
+		  DataToUSBhost.Buttons |= BUTTON_TOGGLE2_DOWN;
+	  }
+	  else {
+		  DataToUSBhost.Buttons &= ~BUTTON_TOGGLE2_DOWN;
+	  }
+	  if (HAL_GPIO_ReadPin(Button1_GPIO_Port, Button1_Pin) == GPIO_PIN_SET) {
+		  DataToUSBhost.Buttons |= BUTTON_1;
+	  }
+	  else {
+		  DataToUSBhost.Buttons &= ~BUTTON_1;
+	  }
+	  if (adc_conv_done != 0) {
+		  adc_conv_done = 0;
+		  DataToUSBhost.Throttle1 = adc_val[0];
+		  DataToUSBhost.Throttle2 = adc_val[1];
+		  DataToUSBhost.Flaps = 	adc_val[2];
+		  DataToUSBhost.X_axis = 	adc_val[3];
+		  DataToUSBhost.Y_axis = 	adc_val[4];
+		  DataToUSBhost.Z_axis = 	adc_val[5];
+
+		  /*ВВОД    710	=   11360     3350    53000
+		    ВПРАВО  1050 =  16800    1800    29000
+		   	ВНИЗ    1567  = 25072     380     6000
+			  ВЛЕВО   2290 =  36640    3000    48000
+			  ВВЕРХ   3700 =  59200    2530    40000
+      */
+
+		  if  ((adc_val[6] < 4000) || (adc_val[6] > 60000)) {
+			  DataToUSBhost.Buttons &= ~BUTTON_ENTER;
+			  DataToUSBhost.Hat = 0;
+		  } else {
+			  if ((adc_val[6] > 5000) && (adc_val[6] <= 13000)) {
+				  DataToUSBhost.Buttons &= ~BUTTON_ENTER;
+				  DataToUSBhost.Hat = HAT_DOWN;
+			  } else {
+				  if ((adc_val[6] > 15000) && (adc_val[6] <= 33000)) {
+					  DataToUSBhost.Hat = HAT_RIGHT;
+					  DataToUSBhost.Buttons &= ~BUTTON_ENTER;
+				  } else {
+					  if ((adc_val[6] > 34000) && (adc_val[6] <= 42000)) {
+						  DataToUSBhost.Hat = HAT_UP;
+						  DataToUSBhost.Buttons &= ~BUTTON_ENTER;
+					  } else {
+						  if ((adc_val[6] > 44000) && (adc_val[6] <= 51000)) {
+							  DataToUSBhost.Hat = HAT_LEFT;
+							  DataToUSBhost.Buttons &= ~BUTTON_ENTER;
+						  } else {
+							  if ((adc_val[6] > 51500)&& (adc_val[6] <= 58000))  {
+								  DataToUSBhost.Hat = 0;
+								  DataToUSBhost.Buttons |= BUTTON_ENTER;
+							  }
+						  }
+					  }
+				  }
+			  }
+		  }
+		  HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
+	  }
+	  USB_Update();
+
+	  HAL_IWDG_Refresh(&hiwdg);
   }
   /* USER CODE END 3 */
 }

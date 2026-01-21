@@ -62,6 +62,20 @@
   */
 
 /* USER CODE BEGIN EXPORTED_TYPES */
+#pragma pack(push, 1)
+typedef struct myInReportStruct
+{
+  uint8_t ReportID;
+  uint16_t Throttle1;
+  uint16_t Throttle2;
+  uint16_t Flaps;
+  uint16_t X_axis;
+  uint16_t Y_axis;
+  uint16_t Z_axis;
+  uint8_t Hat; // 0 - none, 1 - up, 2 - up-right, 3 - right, 4 - down-right...
+  uint8_t Buttons;
+}myInReportStruct;
+#pragma pack(pop)
 
 /* USER CODE END EXPORTED_TYPES */
 
@@ -91,7 +105,7 @@
 extern USBD_CUSTOM_HID_ItfTypeDef USBD_CustomHID_fops_FS;
 
 /* USER CODE BEGIN EXPORTED_VARIABLES */
-
+extern volatile myInReportStruct DataToUSBhost;
 /* USER CODE END EXPORTED_VARIABLES */
 
 /**
@@ -104,7 +118,8 @@ extern USBD_CUSTOM_HID_ItfTypeDef USBD_CustomHID_fops_FS;
   */
 
 /* USER CODE BEGIN EXPORTED_FUNCTIONS */
-
+void HID_REPORT_Init(void);
+void USB_Update(void);
 /* USER CODE END EXPORTED_FUNCTIONS */
 
 /**
