@@ -1,0 +1,6 @@
+build
+/build
+/cmake
+*.json
+mx.scratch
+!.settings
