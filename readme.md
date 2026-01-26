@@ -24,5 +24,7 @@ STM32F4xx_HAL_Driver V1.28.3
 STM32cube for Visual Studio code v3.0
 GCC Compiler
 
+Used external repositories or drivers:
+https://github.com/raulgotor/ams_as5600.git (put it to \AVjoy3\Drivers dir)
 
 Note: this project is in early stage now. Lot of bugs still in code

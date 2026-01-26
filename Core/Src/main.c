@@ -124,9 +124,11 @@ int main(void)
   MX_USB_DEVICE_Init();
   MX_IWDG_Init();
 //  MX_SPI1_Init();
-//  MX_I2C1_Init();
+  MX_I2C1_Init();
+
   /* USER CODE BEGIN 2 */
-HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
+  HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
+  
   /* USER CODE END 2 */
 
   /* Infinite loop */
