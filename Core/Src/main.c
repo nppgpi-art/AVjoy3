@@ -85,17 +85,22 @@ static void MX_SPI1_Init(void);
 static void MX_I2C1_Init(void);
 static void MX_I2C3_Init(void);
 /* USER CODE BEGIN PFP */
-uint32_t const my_i2c_xfer(uint8_t const slave_address,
-                           uint8_t const * const p_tx_buffer,
-                           size_t const tx_buffer_size,
-                           uint8_t * const p_rx_buffer,
-                           size_t const rx_buffer_size);
+
+ 
+uint32_t const _my_i2c1_xfer (uint8_t    const slave_address,
+                           uint8_t    const * const p_tx_buffer,
+                           size_t     const tx_buffer_size,
+                           uint8_t *  const p_rx_buffer,
+                           size_t     const rx_buffer_size);
+
+pf_i2c_xfer_as5600_t my_i2c_xfer;
+
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
-uint32_t const my_i2c_xfer(uint8_t    const slave_address,
+uint32_t const _my_i2c1_xfer (uint8_t    const slave_address,
                            uint8_t    const * const p_tx_buffer,
                            size_t     const tx_buffer_size,
                            uint8_t *  const p_rx_buffer,
@@ -103,6 +108,7 @@ uint32_t const my_i2c_xfer(uint8_t    const slave_address,
 {
 #define _true 0xFF
 #define _false 0x00
+
         uint32_t const timeout = 100;
         HAL_StatusTypeDef result = HAL_OK;
         uint8_t is_rx_operation = _true;
@@ -146,6 +152,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
+  as5600_error_t result;
 	//uint8_t spi1_transmit_buf[2];
   /* USER CODE END 1 */
 
@@ -176,7 +183,8 @@ int main(void)
   MX_I2C3_Init();
   /* USER CODE BEGIN 2 */
   HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
-  
+  pf_i2c_xfer_as5600_t
+  result = as5600_init( (pf_i2c_xfer_as5600_t) _my_i2c1_xfer);
   /* USER CODE END 2 */
 
   /* Infinite loop */

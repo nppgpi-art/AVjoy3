@@ -37,3 +37,8 @@
 5665	6564	7912358390966308	cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj	df1cc73be4c3f951
 5703	6614	7912358391320331	cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj	9171c32aec710c37
 6614	8229	7912358400449717	AVjoy3.elf	28c9fd73e9d97eed
+196	1984	7912420181476610	CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj	ae85f59d617b948b
+211	1996	7912420181677666	CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj	b78558fbe1d3890c
+44	2011	7912420180016044	CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj	cbf9e6a6156f1d2c
+204	2021	7912420181613696	CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj	6b70f3f18ae23581
+225	2073	7912420181830193	CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj	d4a321161833fabd
