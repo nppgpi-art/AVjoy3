@@ -23,6 +23,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "usbd_custom_hid_if.h"
+#include "as5600.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -94,38 +95,39 @@ uint32_t const my_i2c_xfer(uint8_t const slave_address,
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
-uint32_t const my_i2c_xfer(uint8_t const slave_address,
-                           uint8_t const * const p_tx_buffer,
-                           size_t const tx_buffer_size,
-                           uint8_t * const p_rx_buffer,
-                           size_t const rx_buffer_size)
+uint32_t const my_i2c_xfer(uint8_t    const slave_address,
+                           uint8_t    const * const p_tx_buffer,
+                           size_t     const tx_buffer_size,
+                           uint8_t *  const p_rx_buffer,
+                           size_t     const rx_buffer_size)
 {
-
+#define _true 0xFF
+#define _false 0x00
         uint32_t const timeout = 100;
         HAL_StatusTypeDef result = HAL_OK;
-        bool is_rx_operation = true;
+        uint8_t is_rx_operation = _true;
         
         if ((NULL == p_tx_buffer) || (0 == tx_buffer_size)) {
                 result = HAL_ERROR;
 
         } else if ((NULL == p_rx_buffer) || (0 == rx_buffer_size)) {
-                is_rx_operation = false;
+                is_rx_operation = _false;
         }
 
         if (HAL_OK == result) {
                 // TX operation
                 //HAL_StatusTypeDef HAL_I2C_Master_Transmit(I2C_HandleTypeDef *hi2c, uint16_t DevAddress, uint8_t *pData, uint16_t Size, uint32_t Timeout);
-                result = HAL_I2C_Master_Transmit(hi2c1,
+                result = HAL_I2C_Master_Transmit(&hi2c1,
                                                  slave_address,
                                                  p_tx_buffer,
                                                  (uint16_t)tx_buffer_size,
                                                  timeout);
         }
         
-        if ((HAL_OK == result) && (is_rx_operation)) {
+        if ((HAL_OK == result) && (is_rx_operation == _true)) {
                 // RX operation
                 // HAL_StatusTypeDef HAL_I2C_Master_Receive(I2C_HandleTypeDef *hi2c, uint16_t DevAddress, uint8_t *pData, uint16_t Size, uint32_t Timeout);
-                result = HAL_I2C_Master_Receive(hi2c1,
+                result = HAL_I2C_Master_Receive(&hi2c1,
                                                 slave_address,
                                                 p_rx_buffer,
                                                 rx_buffer_size,
@@ -144,7 +146,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-	uint8_t spi1_transmit_buf[2];
+	//uint8_t spi1_transmit_buf[2];
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/

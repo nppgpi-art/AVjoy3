@@ -109,8 +109,6 @@ Discarded input sections
  .text          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .data          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .bss           0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
- .rodata.APBPrescTable
-                0x00000000        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .text.SystemCoreClockUpdate
                 0x00000000       0xec cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
@@ -550,8 +548,6 @@ Discarded input sections
                 0x00000000       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .text.HAL_RCC_DisableCSS
                 0x00000000       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
- .text.HAL_RCC_GetPCLK1Freq
-                0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .text.HAL_RCC_GetPCLK2Freq
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .text.HAL_RCC_GetOscConfig
@@ -2486,8 +2482,6 @@ Discarded input sections
  .text          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .data          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .bss           0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .text.HAL_I2C_Init
-                0x00000000      0x288 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .text.HAL_I2C_DeInit
                 0x00000000       0x5e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .text.HAL_I2C_MspInit
@@ -2650,13 +2644,6 @@ Discarded input sections
                 0x00000000       0x5e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .text.I2C_ConvertOtherXferOptions
                 0x00000000       0x36 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_info    0x00000000     0x2426 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_abbrev  0x00000000      0x2bc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_aranges
-                0x00000000      0x2a8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_rnglists
-                0x00000000      0x23c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_macro   0x00000000      0x277 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_macro   0x00000000      0xad8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_macro   0x00000000      0x2ad cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_macro   0x00000000       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
@@ -2704,12 +2691,6 @@ Discarded input sections
  .debug_macro   0x00000000      0x293 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_macro   0x00000000       0xba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_macro   0x00000000      0x126 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_line    0x00000000     0x3b94 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_str     0x00000000    0x8e5f6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .debug_frame   0x00000000      0xbf4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
- .ARM.attributes
-                0x00000000       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj
@@ -2971,8 +2952,6 @@ Discarded input sections
  .text          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .data          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .bss           0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .text.HAL_SPI_Init
-                0x00000000      0x112 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .text.HAL_SPI_DeInit
                 0x00000000       0x50 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .text.HAL_SPI_MspInit
@@ -3081,13 +3060,6 @@ Discarded input sections
                 0x00000000       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .text.SPI_AbortTx_ISR
                 0x00000000       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_info    0x00000000     0x1530 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_abbrev  0x00000000      0x276 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_aranges
-                0x00000000      0x1d0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_rnglists
-                0x00000000      0x16f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_macro   0x00000000      0x238 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_macro   0x00000000      0xad8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_macro   0x00000000      0x2ad cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_macro   0x00000000       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
@@ -3135,12 +3107,6 @@ Discarded input sections
  .debug_macro   0x00000000      0x293 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_macro   0x00000000       0xba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_macro   0x00000000      0x126 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_line    0x00000000     0x1d82 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_str     0x00000000    0x8de91 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .debug_frame   0x00000000      0x7e0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
- .ARM.attributes
-                0x00000000       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
@@ -4401,12 +4367,8 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .data          0x00000000        0x0 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .bss           0x00000000        0x0 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .bss.hi2c1     0x00000000       0x54 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .bss.hspi1     0x00000000       0x58 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .text.MX_I2C1_Init
-                0x00000000       0x5c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .text.MX_SPI1_Init
-                0x00000000       0x6c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .text.my_i2c_xfer
+                0x00000000       0x94 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .debug_macro   0x00000000      0xad8 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .debug_macro   0x00000000      0x2ad CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .debug_macro   0x00000000       0x2e CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
@@ -4632,12 +4594,8 @@ Discarded input sections
  .bss           0x00000000        0x0 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .text.HAL_ADC_MspDeInit
                 0x00000000       0x44 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .text.HAL_I2C_MspInit
-                0x00000000       0x90 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .text.HAL_I2C_MspDeInit
                 0x00000000       0x44 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .text.HAL_SPI_MspInit
-                0x00000000       0x90 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .text.HAL_SPI_MspDeInit
                 0x00000000       0x3c CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_macro   0x00000000      0xad8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
@@ -5367,7 +5325,7 @@ LOAD C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14
                 0x08000000                g_pfnVectors
                 0x08000194                        . = ALIGN (0x4)
 
-.text           0x08000194     0x7cfc
+.text           0x08000194     0x830c
                 0x08000194                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000194       0x40 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -5532,576 +5490,599 @@ LOAD C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14
  .text.HAL_RCC_GetHCLKFreq
                 0x08003878       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
                 0x08003878                HAL_RCC_GetHCLKFreq
+ .text.HAL_RCC_GetPCLK1Freq
+                0x08003890       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08003890                HAL_RCC_GetPCLK1Freq
  .text.HAL_GPIO_Init
-                0x08003890      0x308 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x08003890                HAL_GPIO_Init
+                0x080038b8      0x308 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x080038b8                HAL_GPIO_Init
  .text.HAL_GPIO_ReadPin
-                0x08003b98       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x08003b98                HAL_GPIO_ReadPin
+                0x08003bc0       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x08003bc0                HAL_GPIO_ReadPin
  .text.HAL_GPIO_WritePin
-                0x08003bc8       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x08003bc8                HAL_GPIO_WritePin
- *fill*         0x08003bfa        0x2 
+                0x08003bf0       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x08003bf0                HAL_GPIO_WritePin
+ *fill*         0x08003c22        0x2 
  .text.HAL_DMA_Init
-                0x08003bfc      0x15c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08003bfc                HAL_DMA_Init
+                0x08003c24      0x15c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08003c24                HAL_DMA_Init
  .text.HAL_DMA_Start_IT
-                0x08003d58       0xb0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08003d58                HAL_DMA_Start_IT
+                0x08003d80       0xb0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08003d80                HAL_DMA_Start_IT
  .text.HAL_DMA_IRQHandler
-                0x08003e08      0x314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08003e08                HAL_DMA_IRQHandler
+                0x08003e30      0x314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08003e30                HAL_DMA_IRQHandler
  .text.DMA_SetConfig
-                0x0800411c       0x5c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08004144       0x5c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.DMA_CalcBaseAndBitshift
-                0x08004178       0x6c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x080041a0       0x6c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.DMA_CheckFifoParam
-                0x080041e4       0xf8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x0800420c       0xf8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.__NVIC_SetPriorityGrouping
-                0x080042dc       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08004304       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x08004324       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x0800434c       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_EnableIRQ
-                0x08004340       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08004368       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x0800437c       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x080043a4       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x080043d0       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- *fill*         0x08004436        0x2 
+                0x080043f8       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ *fill*         0x0800445e        0x2 
  .text.SysTick_Config
-                0x08004438       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08004460       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x0800447c       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x0800447c                HAL_NVIC_SetPriorityGrouping
+                0x080044a4       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x080044a4                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08004492       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08004492                HAL_NVIC_SetPriority
+                0x080044ba       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x080044ba                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x080044ca       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x080044ca                HAL_NVIC_EnableIRQ
+                0x080044f2       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x080044f2                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x080044e6       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x080044e6                HAL_SYSTICK_Config
- *fill*         0x080044fe        0x2 
+                0x0800450e       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x0800450e                HAL_SYSTICK_Config
+ *fill*         0x08004526        0x2 
  .text.HAL_Init
-                0x08004500       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08004500                HAL_Init
+                0x08004528       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08004528                HAL_Init
  .text.HAL_InitTick
-                0x08004544       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08004544                HAL_InitTick
+                0x0800456c       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x0800456c                HAL_InitTick
  .text.HAL_IncTick
-                0x080045a4       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x080045a4                HAL_IncTick
+                0x080045cc       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x080045cc                HAL_IncTick
  .text.HAL_GetTick
-                0x080045cc       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x080045cc                HAL_GetTick
+                0x080045f4       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x080045f4                HAL_GetTick
  .text.HAL_Delay
-                0x080045e4       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x080045e4                HAL_Delay
+                0x0800460c       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x0800460c                HAL_Delay
  .text.HAL_ADC_Init
-                0x0800462c       0x86 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
-                0x0800462c                HAL_ADC_Init
- *fill*         0x080046b2        0x2 
+                0x08004654       0x86 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x08004654                HAL_ADC_Init
+ *fill*         0x080046da        0x2 
  .text.HAL_ADC_Start_DMA
-                0x080046b4      0x1e8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
-                0x080046b4                HAL_ADC_Start_DMA
+                0x080046dc      0x1e8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x080046dc                HAL_ADC_Start_DMA
  .text.HAL_ADC_ConvCpltCallback
-                0x0800489c       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
-                0x0800489c                HAL_ADC_ConvCpltCallback
- .text.HAL_ADC_ConvHalfCpltCallback
-                0x080048b0       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
-                0x080048b0                HAL_ADC_ConvHalfCpltCallback
- .text.HAL_ADC_ErrorCallback
                 0x080048c4       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
-                0x080048c4                HAL_ADC_ErrorCallback
+                0x080048c4                HAL_ADC_ConvCpltCallback
+ .text.HAL_ADC_ConvHalfCpltCallback
+                0x080048d8       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x080048d8                HAL_ADC_ConvHalfCpltCallback
+ .text.HAL_ADC_ErrorCallback
+                0x080048ec       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x080048ec                HAL_ADC_ErrorCallback
  .text.HAL_ADC_ConfigChannel
-                0x080048d8      0x244 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
-                0x080048d8                HAL_ADC_ConfigChannel
+                0x08004900      0x244 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x08004900                HAL_ADC_ConfigChannel
  .text.ADC_Init
-                0x08004b1c      0x1f8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x08004b44      0x1f8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
  .text.ADC_DMAConvCplt
-                0x08004d14       0xba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x08004d3c       0xba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
  .text.ADC_DMAHalfConvCplt
-                0x08004dce       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x08004df6       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
  .text.ADC_DMAError
-                0x08004dea       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+                0x08004e12       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+ .text.HAL_I2C_Init
+                0x08004e40      0x288 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+                0x08004e40                HAL_I2C_Init
  .text.HAL_IWDG_Init
-                0x08004e18       0x88 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
-                0x08004e18                HAL_IWDG_Init
+                0x080050c8       0x88 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+                0x080050c8                HAL_IWDG_Init
  .text.HAL_IWDG_Refresh
-                0x08004ea0       0x20 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
-                0x08004ea0                HAL_IWDG_Refresh
+                0x08005150       0x20 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+                0x08005150                HAL_IWDG_Refresh
+ .text.HAL_SPI_Init
+                0x08005170      0x112 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+                0x08005170                HAL_SPI_Init
  .text.USBD_Init
-                0x08004ec0       0x60 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08004ec0                USBD_Init
+                0x08005282       0x60 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005282                USBD_Init
  .text.USBD_RegisterClass
-                0x08004f20       0x6c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08004f20                USBD_RegisterClass
+                0x080052e2       0x6c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080052e2                USBD_RegisterClass
  .text.USBD_Start
-                0x08004f8c       0x18 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08004f8c                USBD_Start
+                0x0800534e       0x18 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x0800534e                USBD_Start
  .text.USBD_RunTestMode
-                0x08004fa4       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08004fa4                USBD_RunTestMode
+                0x08005366       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005366                USBD_RunTestMode
  .text.USBD_SetClassConfig
-                0x08004fba       0x38 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08004fba                USBD_SetClassConfig
+                0x0800537c       0x38 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x0800537c                USBD_SetClassConfig
  .text.USBD_ClrClassConfig
-                0x08004ff2       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08004ff2                USBD_ClrClassConfig
+                0x080053b4       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080053b4                USBD_ClrClassConfig
  .text.USBD_LL_SetupStage
-                0x08005026       0xaa cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005026                USBD_LL_SetupStage
+                0x080053e8       0xaa cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080053e8                USBD_LL_SetupStage
  .text.USBD_LL_DataOutStage
-                0x080050d0      0x178 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080050d0                USBD_LL_DataOutStage
+                0x08005492      0x178 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005492                USBD_LL_DataOutStage
  .text.USBD_LL_DataInStage
-                0x08005248      0x176 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005248                USBD_LL_DataInStage
+                0x0800560a      0x176 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x0800560a                USBD_LL_DataInStage
  .text.USBD_LL_Reset
-                0x080053be       0xa6 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080053be                USBD_LL_Reset
+                0x08005780       0xa6 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005780                USBD_LL_Reset
  .text.USBD_LL_SetSpeed
-                0x08005464       0x20 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005464                USBD_LL_SetSpeed
+                0x08005826       0x20 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005826                USBD_LL_SetSpeed
  .text.USBD_LL_Suspend
-                0x08005484       0x38 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005484                USBD_LL_Suspend
+                0x08005846       0x38 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005846                USBD_LL_Suspend
  .text.USBD_LL_Resume
-                0x080054bc       0x30 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080054bc                USBD_LL_Resume
+                0x0800587e       0x30 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x0800587e                USBD_LL_Resume
  .text.USBD_LL_SOF
-                0x080054ec       0x40 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080054ec                USBD_LL_SOF
+                0x080058ae       0x40 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080058ae                USBD_LL_SOF
  .text.USBD_LL_IsoINIncomplete
-                0x0800552c       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x0800552c                USBD_LL_IsoINIncomplete
+                0x080058ee       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080058ee                USBD_LL_IsoINIncomplete
  .text.USBD_LL_IsoOUTIncomplete
-                0x08005590       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005590                USBD_LL_IsoOUTIncomplete
+                0x08005952       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005952                USBD_LL_IsoOUTIncomplete
  .text.USBD_LL_DevConnected
-                0x080055f4       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080055f4                USBD_LL_DevConnected
+                0x080059b6       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080059b6                USBD_LL_DevConnected
  .text.USBD_LL_DevDisconnected
-                0x0800560a       0x46 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x0800560a                USBD_LL_DevDisconnected
+                0x080059cc       0x46 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080059cc                USBD_LL_DevDisconnected
  .text.USBD_CoreFindIF
-                0x08005650       0x1a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005650                USBD_CoreFindIF
+                0x08005a12       0x1a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005a12                USBD_CoreFindIF
  .text.USBD_CoreFindEP
-                0x0800566a       0x1a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x0800566a                USBD_CoreFindEP
+                0x08005a2c       0x1a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005a2c                USBD_CoreFindEP
  .text.USBD_GetEpDesc
-                0x08005684       0x70 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08005684                USBD_GetEpDesc
+                0x08005a46       0x70 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005a46                USBD_GetEpDesc
  .text.USBD_GetNextDesc
-                0x080056f4       0x38 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080056f4                USBD_GetNextDesc
+                0x08005ab6       0x38 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08005ab6                USBD_GetNextDesc
  .text.SWAPBYTE
-                0x0800572c       0x3e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- *fill*         0x0800576a        0x2 
+                0x08005aee       0x3e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_StdDevReq
-                0x0800576c       0xe4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x0800576c                USBD_StdDevReq
+                0x08005b2c       0xe4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08005b2c                USBD_StdDevReq
  .text.USBD_StdItfReq
-                0x08005850       0xd8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08005850                USBD_StdItfReq
+                0x08005c10       0xd8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08005c10                USBD_StdItfReq
  .text.USBD_StdEPReq
-                0x08005928      0x33e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08005928                USBD_StdEPReq
- *fill*         0x08005c66        0x2 
+                0x08005ce8      0x33e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08005ce8                USBD_StdEPReq
+ *fill*         0x08006026        0x2 
  .text.USBD_GetDescriptor
-                0x08005c68      0x2d4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08006028      0x2d4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_SetAddress
-                0x08005f3c       0x88 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080062fc       0x88 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_SetConfig
-                0x08005fc4      0x154 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08006384      0x154 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_GetConfig
-                0x08006118       0x6c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080064d8       0x6c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_GetStatus
-                0x08006184       0x68 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08006544       0x68 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_SetFeature
-                0x080061ec       0x52 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080065ac       0x52 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_ClrFeature
-                0x0800623e       0x44 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080065fe       0x44 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_ParseSetupRequest
-                0x08006282       0x74 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08006282                USBD_ParseSetupRequest
+                0x08006642       0x74 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08006642                USBD_ParseSetupRequest
  .text.USBD_CtlError
-                0x080062f6       0x22 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x080062f6                USBD_CtlError
+                0x080066b6       0x22 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080066b6                USBD_CtlError
  .text.USBD_GetString
-                0x08006318       0xa4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08006318                USBD_GetString
+                0x080066d8       0xa4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080066d8                USBD_GetString
  .text.USBD_GetLen
-                0x080063bc       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x0800677c       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_CtlSendData
-                0x080063f0       0x3c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x080063f0                USBD_CtlSendData
+                0x080067b0       0x3c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x080067b0                USBD_CtlSendData
  .text.USBD_CtlContinueSendData
-                0x0800642c       0x22 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x0800642c                USBD_CtlContinueSendData
+                0x080067ec       0x22 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x080067ec                USBD_CtlContinueSendData
  .text.USBD_CtlPrepareRx
-                0x0800644e       0x42 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x0800644e                USBD_CtlPrepareRx
+                0x0800680e       0x42 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x0800680e                USBD_CtlPrepareRx
  .text.USBD_CtlContinueRx
-                0x08006490       0x22 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08006490                USBD_CtlContinueRx
+                0x08006850       0x22 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08006850                USBD_CtlContinueRx
  .text.USBD_CtlSendStatus
-                0x080064b2       0x26 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x080064b2                USBD_CtlSendStatus
+                0x08006872       0x26 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08006872                USBD_CtlSendStatus
  .text.USBD_CtlReceiveStatus
-                0x080064d8       0x26 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x080064d8                USBD_CtlReceiveStatus
- *fill*         0x080064fe        0x2 
+                0x08006898       0x26 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08006898                USBD_CtlReceiveStatus
+ *fill*         0x080068be        0x2 
  .text.USBD_CUSTOM_HID_Init
-                0x08006500      0x158 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x080068c0      0x158 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_DeInit
-                0x08006658       0xf4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006a18       0xf4 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_Setup
-                0x0800674c      0x254 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006b0c      0x254 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_SendReport
-                0x080069a0       0x68 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
-                0x080069a0                USBD_CUSTOM_HID_SendReport
+                0x08006d60       0x68 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006d60                USBD_CUSTOM_HID_SendReport
  .text.USBD_CUSTOM_HID_GetFSCfgDesc
-                0x08006a08       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006dc8       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_GetHSCfgDesc
-                0x08006a6c       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006e2c       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_GetOtherSpeedCfgDesc
-                0x08006ad0       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006e90       0x64 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_DataIn
-                0x08006b34       0x2e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006ef4       0x2e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_DataOut
-                0x08006b62       0x5a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006f22       0x5a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_ReceivePacket
-                0x08006bbc       0x4c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
-                0x08006bbc                USBD_CUSTOM_HID_ReceivePacket
+                0x08006f7c       0x4c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006f7c                USBD_CUSTOM_HID_ReceivePacket
  .text.USBD_CUSTOM_HID_EP0_RxReady
-                0x08006c08       0x58 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08006fc8       0x58 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_GetDeviceQualifierDesc
-                0x08006c60       0x20 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08007020       0x20 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .text.USBD_CUSTOM_HID_RegisterInterface
-                0x08006c80       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
-                0x08006c80                USBD_CUSTOM_HID_RegisterInterface
+                0x08007040       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x08007040                USBD_CUSTOM_HID_RegisterInterface
  .text.HAL_PCD_MspInit
-                0x08006cb4       0xa8 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006cb4                HAL_PCD_MspInit
+                0x08007074       0xa8 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007074                HAL_PCD_MspInit
  .text.HAL_PCD_SetupStageCallback
-                0x08006d5c       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006d5c                HAL_PCD_SetupStageCallback
+                0x0800711c       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x0800711c                HAL_PCD_SetupStageCallback
  .text.HAL_PCD_DataOutStageCallback
-                0x08006d80       0x36 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006d80                HAL_PCD_DataOutStageCallback
+                0x08007140       0x36 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007140                HAL_PCD_DataOutStageCallback
  .text.HAL_PCD_DataInStageCallback
-                0x08006db6       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006db6                HAL_PCD_DataInStageCallback
+                0x08007176       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007176                HAL_PCD_DataInStageCallback
  .text.HAL_PCD_SOFCallback
-                0x08006dea       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006dea                HAL_PCD_SOFCallback
+                0x080071aa       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080071aa                HAL_PCD_SOFCallback
  .text.HAL_PCD_ResetCallback
-                0x08006e06       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006e06                HAL_PCD_ResetCallback
- *fill*         0x08006e42        0x2 
+                0x080071c6       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080071c6                HAL_PCD_ResetCallback
+ *fill*         0x08007202        0x2 
  .text.HAL_PCD_SuspendCallback
-                0x08006e44       0x4c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006e44                HAL_PCD_SuspendCallback
+                0x08007204       0x4c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007204                HAL_PCD_SuspendCallback
  .text.HAL_PCD_ResumeCallback
-                0x08006e90       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006e90                HAL_PCD_ResumeCallback
+                0x08007250       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007250                HAL_PCD_ResumeCallback
  .text.HAL_PCD_ISOOUTIncompleteCallback
-                0x08006eac       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006eac                HAL_PCD_ISOOUTIncompleteCallback
+                0x0800726c       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x0800726c                HAL_PCD_ISOOUTIncompleteCallback
  .text.HAL_PCD_ISOINIncompleteCallback
-                0x08006ed0       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006ed0                HAL_PCD_ISOINIncompleteCallback
+                0x08007290       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007290                HAL_PCD_ISOINIncompleteCallback
  .text.HAL_PCD_ConnectCallback
-                0x08006ef4       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006ef4                HAL_PCD_ConnectCallback
+                0x080072b4       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080072b4                HAL_PCD_ConnectCallback
  .text.HAL_PCD_DisconnectCallback
-                0x08006f10       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006f10                HAL_PCD_DisconnectCallback
+                0x080072d0       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080072d0                HAL_PCD_DisconnectCallback
  .text.USBD_LL_Init
-                0x08006f2c       0x98 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006f2c                USBD_LL_Init
+                0x080072ec       0x98 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080072ec                USBD_LL_Init
  .text.USBD_LL_Start
-                0x08006fc4       0x36 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006fc4                USBD_LL_Start
+                0x08007384       0x36 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007384                USBD_LL_Start
  .text.USBD_LL_OpenEP
-                0x08006ffa       0x4c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08006ffa                USBD_LL_OpenEP
+                0x080073ba       0x4c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080073ba                USBD_LL_OpenEP
  .text.USBD_LL_CloseEP
-                0x08007046       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08007046                USBD_LL_CloseEP
+                0x08007406       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007406                USBD_LL_CloseEP
  .text.USBD_LL_StallEP
-                0x08007084       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08007084                USBD_LL_StallEP
+                0x08007444       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007444                USBD_LL_StallEP
  .text.USBD_LL_ClearStallEP
-                0x080070c2       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x080070c2                USBD_LL_ClearStallEP
+                0x08007482       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007482                USBD_LL_ClearStallEP
  .text.USBD_LL_IsStallEP
-                0x08007100       0x58 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08007100                USBD_LL_IsStallEP
+                0x080074c0       0x58 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080074c0                USBD_LL_IsStallEP
  .text.USBD_LL_SetUSBAddress
-                0x08007158       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08007158                USBD_LL_SetUSBAddress
+                0x08007518       0x3e CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007518                USBD_LL_SetUSBAddress
  .text.USBD_LL_Transmit
-                0x08007196       0x42 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08007196                USBD_LL_Transmit
+                0x08007556       0x42 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007556                USBD_LL_Transmit
  .text.USBD_LL_PrepareReceive
-                0x080071d8       0x42 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x080071d8                USBD_LL_PrepareReceive
- *fill*         0x0800721a        0x2 
+                0x08007598       0x42 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08007598                USBD_LL_PrepareReceive
+ *fill*         0x080075da        0x2 
  .text.USBD_static_malloc
-                0x0800721c       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x0800721c                USBD_static_malloc
+                0x080075dc       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080075dc                USBD_static_malloc
  .text.USBD_static_free
-                0x08007238       0x14 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08007238                USBD_static_free
+                0x080075f8       0x14 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x080075f8                USBD_static_free
  .text.USBD_Get_USB_Status
-                0x0800724c       0x58 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x0800724c                USBD_Get_USB_Status
+                0x0800760c       0x58 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x0800760c                USBD_Get_USB_Status
  .text.MX_USB_DEVICE_Init
-                0x080072a4       0x60 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
-                0x080072a4                MX_USB_DEVICE_Init
+                0x08007664       0x60 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+                0x08007664                MX_USB_DEVICE_Init
  .text.USBD_FS_DeviceDescriptor
-                0x08007304       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08007304                USBD_FS_DeviceDescriptor
+                0x080076c4       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x080076c4                USBD_FS_DeviceDescriptor
  .text.USBD_FS_LangIDStrDescriptor
-                0x08007328       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08007328                USBD_FS_LangIDStrDescriptor
+                0x080076e8       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x080076e8                USBD_FS_LangIDStrDescriptor
  .text.USBD_FS_ProductStrDescriptor
-                0x0800734c       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x0800734c                USBD_FS_ProductStrDescriptor
+                0x0800770c       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x0800770c                USBD_FS_ProductStrDescriptor
  .text.USBD_FS_ManufacturerStrDescriptor
-                0x08007388       0x28 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08007388                USBD_FS_ManufacturerStrDescriptor
+                0x08007748       0x28 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08007748                USBD_FS_ManufacturerStrDescriptor
  .text.USBD_FS_SerialStrDescriptor
-                0x080073b0       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x080073b0                USBD_FS_SerialStrDescriptor
+                0x08007770       0x24 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08007770                USBD_FS_SerialStrDescriptor
  .text.USBD_FS_ConfigStrDescriptor
-                0x080073d4       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x080073d4                USBD_FS_ConfigStrDescriptor
+                0x08007794       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08007794                USBD_FS_ConfigStrDescriptor
  .text.USBD_FS_InterfaceStrDescriptor
-                0x08007410       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08007410                USBD_FS_InterfaceStrDescriptor
+                0x080077d0       0x3c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x080077d0                USBD_FS_InterfaceStrDescriptor
  .text.Get_SerialNum
-                0x0800744c       0x58 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x0800780c       0x58 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
  .text.IntToUnicode
-                0x080074a4       0x7e CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08007864       0x7e CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
  .text.CUSTOM_HID_Init_FS
-                0x08007522       0x10 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+                0x080078e2       0x10 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
  .text.CUSTOM_HID_DeInit_FS
-                0x08007532       0x10 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- *fill*         0x08007542        0x2 
+                0x080078f2       0x10 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ *fill*         0x08007902        0x2 
  .text.CUSTOM_HID_OutEvent_FS
-                0x08007544       0x30 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+                0x08007904       0x30 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
  .text.USB_Update
-                0x08007574       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
-                0x08007574                USB_Update
- .text.main     0x08007590      0x2f4 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x08007590                main
+                0x08007934       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+                0x08007934                USB_Update
+ .text.main     0x08007950      0x300 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x08007950                main
  .text.SystemClock_Config
-                0x08007884       0xdc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x08007884                SystemClock_Config
+                0x08007c50       0xdc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x08007c50                SystemClock_Config
  .text.MX_ADC1_Init
-                0x08007960      0x14c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x08007d2c      0x14c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .text.MX_I2C1_Init
+                0x08007e78       0x5c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .text.MX_I2C3_Init
+                0x08007ed4       0x5c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .text.MX_IWDG_Init
-                0x08007aac       0x34 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x08007f30       0x34 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .text.MX_SPI1_Init
+                0x08007f64       0x6c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .text.MX_DMA_Init
-                0x08007ae0       0x40 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x08007fd0       0x40 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .text.MX_GPIO_Init
-                0x08007b20       0xdc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x08008010       0xdc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .text.Error_Handler
-                0x08007bfc        0xc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x08007bfc                Error_Handler
+                0x080080ec        0xc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x080080ec                Error_Handler
  .text.NMI_Handler
-                0x08007c08        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c08                NMI_Handler
+                0x080080f8        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080080f8                NMI_Handler
  .text.HardFault_Handler
-                0x08007c10        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c10                HardFault_Handler
+                0x08008100        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08008100                HardFault_Handler
  .text.MemManage_Handler
-                0x08007c18        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c18                MemManage_Handler
+                0x08008108        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08008108                MemManage_Handler
  .text.BusFault_Handler
-                0x08007c20        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c20                BusFault_Handler
+                0x08008110        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08008110                BusFault_Handler
  .text.UsageFault_Handler
-                0x08007c28        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c28                UsageFault_Handler
+                0x08008118        0x8 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08008118                UsageFault_Handler
  .text.SVC_Handler
-                0x08007c30        0xe CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c30                SVC_Handler
+                0x08008120        0xe CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08008120                SVC_Handler
  .text.DebugMon_Handler
-                0x08007c3e        0xe CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c3e                DebugMon_Handler
+                0x0800812e        0xe CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800812e                DebugMon_Handler
  .text.PendSV_Handler
-                0x08007c4c        0xe CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c4c                PendSV_Handler
+                0x0800813c        0xe CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800813c                PendSV_Handler
  .text.SysTick_Handler
-                0x08007c5a        0xc CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c5a                SysTick_Handler
- *fill*         0x08007c66        0x2 
+                0x0800814a        0xc CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800814a                SysTick_Handler
+ *fill*         0x08008156        0x2 
  .text.DMA2_Stream0_IRQHandler
-                0x08007c68       0x14 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c68                DMA2_Stream0_IRQHandler
+                0x08008158       0x14 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08008158                DMA2_Stream0_IRQHandler
  .text.OTG_FS_IRQHandler
-                0x08007c7c       0x14 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08007c7c                OTG_FS_IRQHandler
+                0x0800816c       0x14 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800816c                OTG_FS_IRQHandler
  .text.HAL_MspInit
-                0x08007c90       0x50 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                0x08007c90                HAL_MspInit
+                0x08008180       0x50 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x08008180                HAL_MspInit
  .text.HAL_ADC_MspInit
-                0x08007ce0       0xec CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                0x08007ce0                HAL_ADC_MspInit
+                0x080081d0       0xec CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x080081d0                HAL_ADC_MspInit
+ .text.HAL_I2C_MspInit
+                0x080082bc       0x90 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x080082bc                HAL_I2C_MspInit
+ .text.HAL_SPI_MspInit
+                0x0800834c       0x90 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x0800834c                HAL_SPI_MspInit
  .text.Reset_Handler
-                0x08007dcc       0x50 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
-                0x08007dcc                Reset_Handler
+                0x080083dc       0x50 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+                0x080083dc                Reset_Handler
  .text.Default_Handler
-                0x08007e1c        0x2 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
-                0x08007e1c                RTC_Alarm_IRQHandler
-                0x08007e1c                EXTI2_IRQHandler
-                0x08007e1c                SPI4_IRQHandler
-                0x08007e1c                TIM1_CC_IRQHandler
-                0x08007e1c                DMA2_Stream5_IRQHandler
-                0x08007e1c                DMA1_Stream5_IRQHandler
-                0x08007e1c                PVD_IRQHandler
-                0x08007e1c                SDIO_IRQHandler
-                0x08007e1c                TAMP_STAMP_IRQHandler
-                0x08007e1c                EXTI3_IRQHandler
-                0x08007e1c                TIM1_UP_TIM10_IRQHandler
-                0x08007e1c                I2C3_ER_IRQHandler
-                0x08007e1c                EXTI0_IRQHandler
-                0x08007e1c                I2C2_EV_IRQHandler
-                0x08007e1c                DMA1_Stream2_IRQHandler
-                0x08007e1c                FPU_IRQHandler
-                0x08007e1c                DMA2_Stream2_IRQHandler
-                0x08007e1c                SPI1_IRQHandler
-                0x08007e1c                TIM1_BRK_TIM9_IRQHandler
-                0x08007e1c                DMA2_Stream3_IRQHandler
-                0x08007e1c                USART6_IRQHandler
-                0x08007e1c                TIM4_IRQHandler
-                0x08007e1c                I2C1_EV_IRQHandler
-                0x08007e1c                DMA1_Stream6_IRQHandler
-                0x08007e1c                DMA1_Stream1_IRQHandler
-                0x08007e1c                TIM3_IRQHandler
-                0x08007e1c                RCC_IRQHandler
-                0x08007e1c                Default_Handler
-                0x08007e1c                EXTI15_10_IRQHandler
-                0x08007e1c                ADC_IRQHandler
-                0x08007e1c                DMA1_Stream7_IRQHandler
-                0x08007e1c                TIM5_IRQHandler
-                0x08007e1c                DMA2_Stream7_IRQHandler
-                0x08007e1c                I2C3_EV_IRQHandler
-                0x08007e1c                EXTI9_5_IRQHandler
-                0x08007e1c                RTC_WKUP_IRQHandler
-                0x08007e1c                SPI2_IRQHandler
-                0x08007e1c                DMA1_Stream0_IRQHandler
-                0x08007e1c                EXTI4_IRQHandler
-                0x08007e1c                WWDG_IRQHandler
-                0x08007e1c                TIM2_IRQHandler
-                0x08007e1c                OTG_FS_WKUP_IRQHandler
-                0x08007e1c                TIM1_TRG_COM_TIM11_IRQHandler
-                0x08007e1c                EXTI1_IRQHandler
-                0x08007e1c                USART2_IRQHandler
-                0x08007e1c                I2C2_ER_IRQHandler
-                0x08007e1c                DMA2_Stream1_IRQHandler
-                0x08007e1c                FLASH_IRQHandler
-                0x08007e1c                DMA2_Stream4_IRQHandler
-                0x08007e1c                USART1_IRQHandler
-                0x08007e1c                SPI3_IRQHandler
-                0x08007e1c                DMA1_Stream4_IRQHandler
-                0x08007e1c                I2C1_ER_IRQHandler
-                0x08007e1c                DMA2_Stream6_IRQHandler
-                0x08007e1c                DMA1_Stream3_IRQHandler
- .text.memset   0x08007e1e       0x10 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
-                0x08007e1e                memset
- *fill*         0x08007e2e        0x2 
+                0x0800842c        0x2 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+                0x0800842c                RTC_Alarm_IRQHandler
+                0x0800842c                EXTI2_IRQHandler
+                0x0800842c                SPI4_IRQHandler
+                0x0800842c                TIM1_CC_IRQHandler
+                0x0800842c                DMA2_Stream5_IRQHandler
+                0x0800842c                DMA1_Stream5_IRQHandler
+                0x0800842c                PVD_IRQHandler
+                0x0800842c                SDIO_IRQHandler
+                0x0800842c                TAMP_STAMP_IRQHandler
+                0x0800842c                EXTI3_IRQHandler
+                0x0800842c                TIM1_UP_TIM10_IRQHandler
+                0x0800842c                I2C3_ER_IRQHandler
+                0x0800842c                EXTI0_IRQHandler
+                0x0800842c                I2C2_EV_IRQHandler
+                0x0800842c                DMA1_Stream2_IRQHandler
+                0x0800842c                FPU_IRQHandler
+                0x0800842c                DMA2_Stream2_IRQHandler
+                0x0800842c                SPI1_IRQHandler
+                0x0800842c                TIM1_BRK_TIM9_IRQHandler
+                0x0800842c                DMA2_Stream3_IRQHandler
+                0x0800842c                USART6_IRQHandler
+                0x0800842c                TIM4_IRQHandler
+                0x0800842c                I2C1_EV_IRQHandler
+                0x0800842c                DMA1_Stream6_IRQHandler
+                0x0800842c                DMA1_Stream1_IRQHandler
+                0x0800842c                TIM3_IRQHandler
+                0x0800842c                RCC_IRQHandler
+                0x0800842c                Default_Handler
+                0x0800842c                EXTI15_10_IRQHandler
+                0x0800842c                ADC_IRQHandler
+                0x0800842c                DMA1_Stream7_IRQHandler
+                0x0800842c                TIM5_IRQHandler
+                0x0800842c                DMA2_Stream7_IRQHandler
+                0x0800842c                I2C3_EV_IRQHandler
+                0x0800842c                EXTI9_5_IRQHandler
+                0x0800842c                RTC_WKUP_IRQHandler
+                0x0800842c                SPI2_IRQHandler
+                0x0800842c                DMA1_Stream0_IRQHandler
+                0x0800842c                EXTI4_IRQHandler
+                0x0800842c                WWDG_IRQHandler
+                0x0800842c                TIM2_IRQHandler
+                0x0800842c                OTG_FS_WKUP_IRQHandler
+                0x0800842c                TIM1_TRG_COM_TIM11_IRQHandler
+                0x0800842c                EXTI1_IRQHandler
+                0x0800842c                USART2_IRQHandler
+                0x0800842c                I2C2_ER_IRQHandler
+                0x0800842c                DMA2_Stream1_IRQHandler
+                0x0800842c                FLASH_IRQHandler
+                0x0800842c                DMA2_Stream4_IRQHandler
+                0x0800842c                USART1_IRQHandler
+                0x0800842c                SPI3_IRQHandler
+                0x0800842c                DMA1_Stream4_IRQHandler
+                0x0800842c                I2C1_ER_IRQHandler
+                0x0800842c                DMA2_Stream6_IRQHandler
+                0x0800842c                DMA1_Stream3_IRQHandler
+ .text.memset   0x0800842e       0x10 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x0800842e                memset
+ *fill*         0x0800843e        0x2 
  .text.__libc_init_array
-                0x08007e30       0x48 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
-                0x08007e30                __libc_init_array
+                0x08008440       0x48 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x08008440                __libc_init_array
  *(.glue_7)
- .glue_7        0x08007e78        0x0 linker stubs
+ .glue_7        0x08008488        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08007e78        0x0 linker stubs
+ .glue_7t       0x08008488        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08007e78        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08008488        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x08007e78        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08007e78                _init
- .init          0x08007e7c        0x8 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08008488        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08008488                _init
+ .init          0x0800848c        0x8 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x08007e84        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08007e84                _fini
- .fini          0x08007e88        0x8 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x08007e90                        . = ALIGN (0x4)
-                0x08007e90                        _etext = .
+ .fini          0x08008494        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08008494                _fini
+ .fini          0x08008498        0x8 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x080084a0                        . = ALIGN (0x4)
+                0x080084a0                        _etext = .
 
-.vfp11_veneer   0x08007e90        0x0
- .vfp11_veneer  0x08007e90        0x0 linker stubs
+.vfp11_veneer   0x080084a0        0x0
+ .vfp11_veneer  0x080084a0        0x0 linker stubs
 
-.v4_bx          0x08007e90        0x0
- .v4_bx         0x08007e90        0x0 linker stubs
+.v4_bx          0x080084a0        0x0
+ .v4_bx         0x080084a0        0x0 linker stubs
 
-.iplt           0x08007e90        0x0
- .iplt          0x08007e90        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x080084a0        0x0
+ .iplt          0x080084a0        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x08007e90       0x68
-                0x08007e90                        . = ALIGN (0x4)
+.rodata         0x080084a0       0x70
+                0x080084a0                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x08007e90       0x4d CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .rodata        0x080084a0       0x4d CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
  *(.rodata*)
- *fill*         0x08007edd        0x3 
+ *fill*         0x080084ed        0x3 
  .rodata.AHBPrescTable
-                0x08007ee0       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08007ee0                AHBPrescTable
+                0x080084f0       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x080084f0                AHBPrescTable
+ .rodata.APBPrescTable
+                0x08008500        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08008500                APBPrescTable
  .rodata.flagBitshiftOffset.0
-                0x08007ef0        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08007ef8                        . = ALIGN (0x4)
+                0x08008508        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08008510                        . = ALIGN (0x4)
 
-.ARM.extab      0x08007ef8        0x0
-                0x08007ef8                        . = ALIGN (0x4)
+.ARM.extab      0x08008510        0x0
+                0x08008510                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08007ef8                        . = ALIGN (0x4)
+                0x08008510                        . = ALIGN (0x4)
 
-.ARM            0x08007ef8        0x8
-                0x08007ef8                        . = ALIGN (0x4)
-                0x08007ef8                        __exidx_start = .
+.ARM            0x08008510        0x8
+                0x08008510                        . = ALIGN (0x4)
+                0x08008510                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x08007ef8        0x8 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x08007f00                        __exidx_end = .
-                0x08007f00                        . = ALIGN (0x4)
+ .ARM.exidx     0x08008510        0x8 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08008518                        __exidx_end = .
+                0x08008518                        . = ALIGN (0x4)
 
-.preinit_array  0x08007f00        0x0
-                0x08007f00                        . = ALIGN (0x4)
-                0x08007f00                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08008518        0x0
+                0x08008518                        . = ALIGN (0x4)
+                0x08008518                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08007f00                        PROVIDE (__preinit_array_end = .)
-                0x08007f00                        . = ALIGN (0x4)
+                0x08008518                        PROVIDE (__preinit_array_end = .)
+                0x08008518                        . = ALIGN (0x4)
 
-.init_array     0x08007f00        0x4
-                0x08007f00                        . = ALIGN (0x4)
-                0x08007f00                        PROVIDE (__init_array_start = .)
+.init_array     0x08008518        0x4
+                0x08008518                        . = ALIGN (0x4)
+                0x08008518                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08007f00        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08007f04                        PROVIDE (__init_array_end = .)
-                0x08007f04                        . = ALIGN (0x4)
+ .init_array    0x08008518        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0800851c                        PROVIDE (__init_array_end = .)
+                0x0800851c                        . = ALIGN (0x4)
 
-.fini_array     0x08007f04        0x4
-                0x08007f04                        . = ALIGN (0x4)
+.fini_array     0x0800851c        0x4
+                0x0800851c                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08007f04        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x0800851c        0x4 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08007f08                        . = ALIGN (0x4)
-                0x08007f08                        _sidata = LOADADDR (.data)
+                0x08008520                        . = ALIGN (0x4)
+                0x08008520                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08007f08        0x0
- .rel.iplt      0x08007f08        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x08008520        0x0
+ .rel.iplt      0x08008520        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000      0x144 load address 0x08007f08
+.data           0x20000000      0x144 load address 0x08008520
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -6153,10 +6134,10 @@ LOAD C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14
  *(.RamFunc*)
                 0x20000144                        . = ALIGN (0x4)
 
-.igot.plt       0x20000144        0x0 load address 0x0800804c
+.igot.plt       0x20000144        0x0 load address 0x08008664
  .igot.plt      0x20000144        0x0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x20000144        0x0 load address 0x0800804c
+.tdata          0x20000144        0x0 load address 0x08008664
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x20000144                        . = ALIGN (0x4)
                 0x20000144                        _edata = .
@@ -6173,7 +6154,7 @@ LOAD C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x20000144        0x0 load address 0x0800804c
+.tbss           0x20000144        0x0 load address 0x08008664
                 0x20000144                        _sbss = .
                 0x20000144                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -6190,7 +6171,7 @@ LOAD C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x20000144      0xb24 load address 0x0800804c
+.bss            0x20000144      0xc24 load address 0x08008664
  *(.bss)
  .bss           0x20000144       0x1c C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.bss*)
@@ -6217,38 +6198,44 @@ LOAD C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14
  .bss.hdma_adc1
                 0x20000bd8       0x60 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
                 0x20000bd8                hdma_adc1
- .bss.hiwdg     0x20000c38        0xc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x20000c38                hiwdg
+ .bss.hi2c1     0x20000c38       0x54 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000c38                hi2c1
+ .bss.hi2c3     0x20000c8c       0x54 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000c8c                hi2c3
+ .bss.hiwdg     0x20000ce0        0xc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000ce0                hiwdg
+ .bss.hspi1     0x20000cec       0x58 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000cec                hspi1
  .bss.adc_conv_done
-                0x20000c44        0x1 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x20000c44                adc_conv_done
- *fill*         0x20000c45        0x3 
+                0x20000d44        0x1 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000d44                adc_conv_done
+ *fill*         0x20000d45        0x3 
  .bss.adc_raw_data
-                0x20000c48        0xe CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x20000c48                adc_raw_data
- *fill*         0x20000c56        0x2 
- .bss.adc_val   0x20000c58        0xe CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
-                0x20000c58                adc_val
+                0x20000d48        0xe CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000d48                adc_raw_data
+ *fill*         0x20000d56        0x2 
+ .bss.adc_val   0x20000d58        0xe CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x20000d58                adc_val
  *(COMMON)
-                0x20000c68                        . = ALIGN (0x4)
- *fill*         0x20000c66        0x2 
-                0x20000c68                        _ebss = .
-                0x20000c68                        __bss_end__ = _ebss
+                0x20000d68                        . = ALIGN (0x4)
+ *fill*         0x20000d66        0x2 
+                0x20000d68                        _ebss = .
+                0x20000d68                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20000c68      0x600 load address 0x0800804c
-                0x20000c68                        . = ALIGN (0x8)
+                0x20000d68      0x600 load address 0x08008664
+                0x20000d68                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x20000c68                        PROVIDE (_end = .)
-                0x20000e68                        . = (. + _Min_Heap_Size)
- *fill*         0x20000c68      0x200 
-                0x20001268                        . = (. + _Min_Stack_Size)
- *fill*         0x20000e68      0x400 
-                0x20001268                        . = ALIGN (0x8)
+                0x20000d68                        PROVIDE (_end = .)
+                0x20000f68                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000d68      0x200 
+                0x20001368                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000f68      0x400 
+                0x20001368                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -6284,43 +6271,47 @@ LOAD linker stubs
  .ARM.attributes
                 0x0000022a       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
  .ARM.attributes
-                0x0000025e       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+                0x0000025e       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .ARM.attributes
-                0x00000292       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x00000292       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
  .ARM.attributes
-                0x000002c6       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x000002c6       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .ARM.attributes
-                0x000002fa       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x000002fa       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
  .ARM.attributes
-                0x0000032e       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x0000032e       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .ARM.attributes
-                0x00000362       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x00000362       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
  .ARM.attributes
-                0x00000396       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+                0x00000396       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .ARM.attributes
-                0x000003ca       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x000003ca       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
  .ARM.attributes
-                0x000003fe       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+                0x000003fe       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
  .ARM.attributes
-                0x00000432       0x34 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x00000432       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
  .ARM.attributes
-                0x00000466       0x34 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x00000466       0x34 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
  .ARM.attributes
-                0x0000049a       0x34 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x0000049a       0x34 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .ARM.attributes
-                0x000004ce       0x21 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+                0x000004ce       0x34 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
  .ARM.attributes
-                0x000004ef       0x22 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x00000502       0x34 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .ARM.attributes
-                0x00000511       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x00000536       0x21 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
  .ARM.attributes
-                0x00000545       0x22 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                0x00000557       0x22 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
  .ARM.attributes
-                0x00000567       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x00000579       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
  .ARM.attributes
-                0x0000059b       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x000005ad       0x22 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x000005cf       0x22 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x000005cf       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000603       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000637       0x22 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -6334,7 +6325,9 @@ LOAD linker stubs
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+ .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
@@ -6349,7 +6342,7 @@ LOAD linker stubs
  .comment       0x00000043       0x44 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
  .comment       0x00000043       0x44 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_info     0x00000000    0x104d6
+.debug_info     0x00000000    0x13f53
  .debug_info    0x00000000      0x53e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_info    0x0000053e     0x1577 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
  .debug_info    0x00001ab5      0x6ea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c.obj
@@ -6360,23 +6353,25 @@ LOAD linker stubs
  .debug_info    0x00005416      0xcf6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_info    0x0000610c      0x8bb cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_info    0x000069c7      0xce0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
- .debug_info    0x000076a7      0x1d8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
- .debug_info    0x0000787f      0xe12 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_info    0x00008691      0xaeb cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_info    0x0000917c      0x762 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_info    0x000098de      0xc60 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_info    0x0000a53e     0x1c0d CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_info    0x0000c14b      0x6d1 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_info    0x0000c81c      0x458 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_info    0x0000cc74      0x7b0 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- .debug_info    0x0000d424     0x1633 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .debug_info    0x0000ea57      0x897 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_info    0x0000f2ee      0xfcd CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_info    0x000102bb       0x30 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
- .debug_info    0x000102eb       0xe0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_info    0x000103cb      0x10b C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_info    0x000076a7     0x2426 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+ .debug_info    0x00009acd      0x1d8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .debug_info    0x00009ca5     0x1530 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+ .debug_info    0x0000b1d5      0xe12 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_info    0x0000bfe7      0xaeb cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_info    0x0000cad2      0x762 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_info    0x0000d234      0xc60 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_info    0x0000de94     0x1c0d CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_info    0x0000faa1      0x6d1 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_info    0x00010172      0x458 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_info    0x000105ca      0x7b0 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ .debug_info    0x00010d7a     0x1757 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .debug_info    0x000124d1      0x897 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_info    0x00012d68      0xfd0 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_info    0x00013d38       0x30 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+ .debug_info    0x00013d68       0xe0 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_info    0x00013e48      0x10b C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_abbrev   0x00000000     0x31e8
+.debug_abbrev   0x00000000     0x372c
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_abbrev  0x0000011a      0x2b6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
  .debug_abbrev  0x000003d0      0x1da cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c.obj
@@ -6387,23 +6382,25 @@ LOAD linker stubs
  .debug_abbrev  0x00000f07      0x31d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_abbrev  0x00001224      0x24b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_abbrev  0x0000146f      0x20e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
- .debug_abbrev  0x0000167d      0x12c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
- .debug_abbrev  0x000017a9      0x27c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_abbrev  0x00001a25      0x26f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_abbrev  0x00001c94      0x19a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_abbrev  0x00001e2e      0x2d0 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_abbrev  0x000020fe      0x33f CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_abbrev  0x0000243d      0x194 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_abbrev  0x000025d1      0x1e1 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_abbrev  0x000027b2      0x206 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- .debug_abbrev  0x000029b8      0x2bc CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .debug_abbrev  0x00002c74      0x1bf CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_abbrev  0x00002e33      0x22a CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_abbrev  0x0000305d       0x24 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
- .debug_abbrev  0x00003081       0x9e C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_abbrev  0x0000311f       0xc9 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_abbrev  0x0000167d      0x2bc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+ .debug_abbrev  0x00001939      0x12c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .debug_abbrev  0x00001a65      0x276 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+ .debug_abbrev  0x00001cdb      0x27c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_abbrev  0x00001f57      0x26f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_abbrev  0x000021c6      0x19a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_abbrev  0x00002360      0x2d0 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_abbrev  0x00002630      0x33f CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_abbrev  0x0000296f      0x194 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_abbrev  0x00002b03      0x1e1 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_abbrev  0x00002ce4      0x206 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ .debug_abbrev  0x00002eea      0x2cf CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x000031b9      0x1bf CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_abbrev  0x00003378      0x229 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_abbrev  0x000035a1       0x24 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+ .debug_abbrev  0x000035c5       0x9e C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x00003663       0xc9 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_aranges  0x00000000      0xd78
+.debug_aranges  0x00000000     0x1200
  .debug_aranges
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_aranges
@@ -6425,38 +6422,42 @@ LOAD linker stubs
  .debug_aranges
                 0x000006d8       0xe8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
  .debug_aranges
-                0x000007c0       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+                0x000007c0      0x2a8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_aranges
-                0x000007e8       0xd8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x00000a68       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
  .debug_aranges
-                0x000008c0       0x90 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x00000a90      0x1d0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_aranges
-                0x00000950       0x50 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x00000c60       0xd8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
  .debug_aranges
-                0x000009a0       0x80 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x00000d38       0x90 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .debug_aranges
-                0x00000a20      0x110 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x00000dc8       0x50 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
  .debug_aranges
-                0x00000b30       0x20 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+                0x00000e18       0x80 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .debug_aranges
-                0x00000b50       0x60 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x00000e98      0x110 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
  .debug_aranges
-                0x00000bb0       0x40 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+                0x00000fa8       0x20 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
  .debug_aranges
-                0x00000bf0       0x60 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x00000fc8       0x60 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
  .debug_aranges
-                0x00000c50       0x70 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x00001028       0x40 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
  .debug_aranges
-                0x00000cc0       0x50 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x00001068       0x70 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .debug_aranges
-                0x00000d10       0x28 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+                0x000010d8       0x70 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_aranges
-                0x00000d38       0x20 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x00001148       0x50 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_aranges
-                0x00000d58       0x20 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x00001198       0x28 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+ .debug_aranges
+                0x000011c0       0x20 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_aranges
+                0x000011e0       0x20 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_rnglists
-                0x00000000      0x9f2
+                0x00000000      0xdaa
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_rnglists
@@ -6478,37 +6479,41 @@ LOAD linker stubs
  .debug_rnglists
                 0x00000525       0xb5 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
  .debug_rnglists
-                0x000005da       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+                0x000005da      0x23c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
  .debug_rnglists
-                0x000005f4       0xa1 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x00000816       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
  .debug_rnglists
-                0x00000695       0x6e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x00000830      0x16f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
  .debug_rnglists
-                0x00000703       0x37 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x0000099f       0xa1 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
  .debug_rnglists
-                0x0000073a       0x5e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+                0x00000a40       0x6e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .debug_rnglists
-                0x00000798       0xc9 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x00000aae       0x37 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
  .debug_rnglists
-                0x00000861       0x13 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+                0x00000ae5       0x5e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
  .debug_rnglists
-                0x00000874       0x43 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x00000b43       0xc9 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
  .debug_rnglists
-                0x000008b7       0x2c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+                0x00000c0c       0x13 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
  .debug_rnglists
-                0x000008e3       0x47 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+                0x00000c1f       0x43 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
  .debug_rnglists
-                0x0000092a       0x4f CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+                0x00000c62       0x2c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
  .debug_rnglists
-                0x00000979       0x3a CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x00000c8e       0x54 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x000009b3       0x19 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+                0x00000ce2       0x4f CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_rnglists
-                0x000009cc       0x13 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x00000d31       0x3a CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_rnglists
-                0x000009df       0x13 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x00000d6b       0x19 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+ .debug_rnglists
+                0x00000d84       0x13 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_rnglists
+                0x00000d97       0x13 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_macro    0x00000000    0x19f18
+.debug_macro    0x00000000    0x1a3d3
  .debug_macro   0x00000000      0x229 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x00000229      0xad8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x00000d01       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -6566,56 +6571,58 @@ LOAD linker stubs
  .debug_macro   0x00015bec      0x229 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_macro   0x00015e15      0x289 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_macro   0x0001609e      0x22a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
- .debug_macro   0x000162c8      0x235 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
- .debug_macro   0x000164fd      0x39f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001689c       0x6e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001690a       0x2a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016934       0x94 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000169c8       0x3c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016a04       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016a38       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016a4e       0x57 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016aa5       0x9e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016b43      0x364 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016ea7      0x112 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016fb9       0x10 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016fc9       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00016fdf       0x4a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00017029       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001705d       0x10 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001706d       0x58 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000170c5      0x1de cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000172a3       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000172b9       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000172cf      0x170 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001743f       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00017455       0x3c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00017491       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000174a7       0x29 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000174d0       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000174e6       0x20 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00017506       0x56 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001755c       0x94 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x000175f0       0x78 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x00017668      0x215 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_macro   0x0001787d      0x3a9 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_macro   0x00017c26      0x20f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_macro   0x00017e35      0x3a5 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_macro   0x000181da      0x3b8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_macro   0x00018592       0x65 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_macro   0x000185f7      0x3bc CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_macro   0x000189b3       0x74 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_macro   0x00018a27       0x9a CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_macro   0x00018ac1      0x3d9 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_macro   0x00018e9a       0x22 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_macro   0x00018ebc      0x3e2 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_macro   0x0001929e       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_macro   0x000192ba      0x3be CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- .debug_macro   0x00019678      0x426 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .debug_macro   0x00019a9e      0x242 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_macro   0x00019ce0      0x238 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_macro   0x000162c8      0x277 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+ .debug_macro   0x0001653f      0x235 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .debug_macro   0x00016774      0x238 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+ .debug_macro   0x000169ac      0x39f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016d4b       0x6e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016db9       0x2a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016de3       0x94 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016e77       0x3c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016eb3       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016ee7       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016efd       0x57 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016f54       0x9e cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00016ff2      0x364 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017356      0x112 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017468       0x10 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017478       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x0001748e       0x4a cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x000174d8       0x34 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x0001750c       0x10 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x0001751c       0x58 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017574      0x1de cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017752       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017768       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x0001777e      0x170 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x000178ee       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017904       0x3c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017940       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017956       0x29 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x0001797f       0x16 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017995       0x20 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x000179b5       0x56 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017a0b       0x94 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017a9f       0x78 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017b17      0x215 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_macro   0x00017d2c      0x3a9 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_macro   0x000180d5      0x20f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_macro   0x000182e4      0x3a5 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_macro   0x00018689      0x3b8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_macro   0x00018a41       0x65 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_macro   0x00018aa6      0x3bc CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_macro   0x00018e62       0x74 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_macro   0x00018ed6       0x9a CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_macro   0x00018f70      0x3d9 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_macro   0x00019349       0x22 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_macro   0x0001936b      0x3e2 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_macro   0x0001974d       0x1c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_macro   0x00019769      0x3be CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ .debug_macro   0x00019b27      0x432 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .debug_macro   0x00019f59      0x242 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_macro   0x0001a19b      0x238 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
 
-.debug_line     0x00000000    0x12f7d
+.debug_line     0x00000000    0x18921
  .debug_line    0x00000000      0x86b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_line    0x0000086b     0x1530 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
  .debug_line    0x00001d9b      0x8b0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c.obj
@@ -6626,51 +6633,55 @@ LOAD linker stubs
  .debug_line    0x00006f57      0xdb7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_line    0x00007d0e      0xaea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_line    0x000087f8     0x1232 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
- .debug_line    0x00009a2a      0x874 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
- .debug_line    0x0000a29e      0xfa2 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_line    0x0000b240     0x1164 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_line    0x0000c3a4      0xaa9 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_line    0x0000ce4d      0xe4f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_line    0x0000dc9c      0xe92 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_line    0x0000eb2e      0xab1 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_line    0x0000f5df      0xb18 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_line    0x000100f7      0xae8 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- .debug_line    0x00010bdf      0xe63 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .debug_line    0x00011a42      0x8d4 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_line    0x00012316      0x907 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_line    0x00012c1d       0x7a CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
- .debug_line    0x00012c97      0x17e C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_line    0x00012e15      0x168 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_line    0x00009a2a     0x3b94 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+ .debug_line    0x0000d5be      0x874 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .debug_line    0x0000de32     0x1d82 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+ .debug_line    0x0000fbb4      0xfa2 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_line    0x00010b56     0x1164 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_line    0x00011cba      0xaa9 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_line    0x00012763      0xe4f cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_line    0x000135b2      0xe92 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_line    0x00014444      0xab1 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_line    0x00014ef5      0xb18 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_line    0x00015a0d      0xae8 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ .debug_line    0x000164f5      0xef1 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .debug_line    0x000173e6      0x8d4 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_line    0x00017cba      0x907 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_line    0x000185c1       0x7a CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+ .debug_line    0x0001863b      0x17e C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_line    0x000187b9      0x168 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_str      0x00000000    0x961f9
- .debug_str     0x00000000    0x961f9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+.debug_str      0x00000000    0x972a0
+ .debug_str     0x00000000    0x972a0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
                               0x8d5e5 (size before relaxing)
- .debug_str     0x000961f9    0x8e0b1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
- .debug_str     0x000961f9    0x8d9a1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c.obj
- .debug_str     0x000961f9    0x8df8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.c.obj
- .debug_str     0x000961f9    0x8da19 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
- .debug_str     0x000961f9    0x8d760 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_str     0x000961f9    0x8d9ed cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_str     0x000961f9    0x8dd71 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_str     0x000961f9    0x8e007 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_str     0x000961f9    0x8dbc0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
- .debug_str     0x000961f9    0x8d58a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
- .debug_str     0x000961f9    0x91c48 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_str     0x000961f9    0x91a73 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_str     0x000961f9    0x91948 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_str     0x000961f9    0x91eae cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_str     0x000961f9    0x928f7 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_str     0x000961f9    0x91bf0 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_str     0x000961f9    0x91846 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_str     0x000961f9    0x91bef CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- .debug_str     0x000961f9    0x9291c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .debug_str     0x000961f9    0x8dd53 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_str     0x000961f9    0x8e127 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_str     0x000961f9       0x72 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
- .debug_str     0x000961f9      0x211 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_str     0x000961f9      0x272 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_str     0x000972a0    0x8e0b1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
+ .debug_str     0x000972a0    0x8d9a1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c.obj
+ .debug_str     0x000972a0    0x8df8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.c.obj
+ .debug_str     0x000972a0    0x8da19 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+ .debug_str     0x000972a0    0x8d760 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .debug_str     0x000972a0    0x8d9ed cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_str     0x000972a0    0x8dd71 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_str     0x000972a0    0x8e007 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_str     0x000972a0    0x8dbc0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
+ .debug_str     0x000972a0    0x8e5f6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+ .debug_str     0x000972a0    0x8d58a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .debug_str     0x000972a0    0x8de91 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+ .debug_str     0x000972a0    0x91c48 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_str     0x000972a0    0x91a73 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_str     0x000972a0    0x91948 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_str     0x000972a0    0x91eae cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_str     0x000972a0    0x928f7 CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_str     0x000972a0    0x91bf0 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_str     0x000972a0    0x91846 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_str     0x000972a0    0x91bef CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ .debug_str     0x000972a0    0x929eb CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .debug_str     0x000972a0    0x8dd53 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_str     0x000972a0    0x8e127 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_str     0x000972a0       0x72 CMakeFiles/AVjoy3.dir/startup_stm32f401xc.s.obj
+ .debug_str     0x000972a0      0x211 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_str     0x000972a0      0x272 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_frame    0x00000000     0x31e4
+.debug_frame    0x00000000     0x45fc
  .debug_frame   0x00000000       0x50 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_frame   0x00000050      0x574 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c.obj
  .debug_frame   0x000005c4       0xa0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c.obj
@@ -6681,22 +6692,24 @@ LOAD linker stubs
  .debug_frame   0x000012c0      0x4b8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_frame   0x00001778      0x31c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_frame   0x00001a94      0x3bc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
- .debug_frame   0x00001e50       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
- .debug_frame   0x00001ea8      0x370 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_frame   0x00002218      0x234 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_frame   0x0000244c      0x10c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_frame   0x00002558      0x1e8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
- .debug_frame   0x00002740      0x46c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_frame   0x00002bac       0x2c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_frame   0x00002bd8      0x154 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_frame   0x00002d2c       0xa4 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
- .debug_frame   0x00002dd0      0x12c CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
- .debug_frame   0x00002efc      0x130 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_frame   0x0000302c      0x10c CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_frame   0x00003138       0x2c C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_frame   0x00003164       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_frame   0x00003198       0x20 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x000031b8       0x2c C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x00001e50      0xbf4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj
+ .debug_frame   0x00002a44       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj
+ .debug_frame   0x00002a9c      0x7e0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj
+ .debug_frame   0x0000327c      0x370 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_frame   0x000035ec      0x234 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_frame   0x00003820      0x10c cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_frame   0x0000392c      0x1e8 cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir/__/__/Middlewares/ST/STM32_USB_Device_Library/Class/CustomHID/Src/usbd_customhid.c.obj
+ .debug_frame   0x00003b14      0x46c CMakeFiles/AVjoy3.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_frame   0x00003f80       0x2c CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_frame   0x00003fac      0x154 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_frame   0x00004100       0xa4 CMakeFiles/AVjoy3.dir/USB_DEVICE/App/usbd_custom_hid_if.c.obj
+ .debug_frame   0x000041a4      0x170 CMakeFiles/AVjoy3.dir/Core/Src/main.c.obj
+ .debug_frame   0x00004314      0x130 CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_frame   0x00004444      0x10c CMakeFiles/AVjoy3.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_frame   0x00004550       0x2c C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000457c       0x34 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x000045b0       0x20 C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x000045d0       0x2c C:/Users/absalikov_r/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_line_str
                 0x00000000       0x56
