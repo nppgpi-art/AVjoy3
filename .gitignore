@@ -1,7 +1,2 @@
-build
-/build
-/cmake
 /Drivers/ams_as5600
-*.json
 mx.scratch
-!.settings
