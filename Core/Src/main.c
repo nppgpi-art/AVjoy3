@@ -57,6 +57,7 @@ ADC_HandleTypeDef hadc1;
 DMA_HandleTypeDef hdma_adc1;
 
 I2C_HandleTypeDef hi2c1;
+I2C_HandleTypeDef hi2c3;
 
 IWDG_HandleTypeDef hiwdg;
 
@@ -81,13 +82,58 @@ static void MX_ADC1_Init(void);
 static void MX_IWDG_Init(void);
 static void MX_SPI1_Init(void);
 static void MX_I2C1_Init(void);
+static void MX_I2C3_Init(void);
 /* USER CODE BEGIN PFP */
-
+uint32_t const my_i2c_xfer(uint8_t const slave_address,
+                           uint8_t const * const p_tx_buffer,
+                           size_t const tx_buffer_size,
+                           uint8_t * const p_rx_buffer,
+                           size_t const rx_buffer_size);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+uint32_t const my_i2c_xfer(uint8_t const slave_address,
+                           uint8_t const * const p_tx_buffer,
+                           size_t const tx_buffer_size,
+                           uint8_t * const p_rx_buffer,
+                           size_t const rx_buffer_size)
+{
+
+        uint32_t const timeout = 100;
+        HAL_StatusTypeDef result = HAL_OK;
+        bool is_rx_operation = true;
+        
+        if ((NULL == p_tx_buffer) || (0 == tx_buffer_size)) {
+                result = HAL_ERROR;
+
+        } else if ((NULL == p_rx_buffer) || (0 == rx_buffer_size)) {
+                is_rx_operation = false;
+        }
+
+        if (HAL_OK == result) {
+                // TX operation
+                //HAL_StatusTypeDef HAL_I2C_Master_Transmit(I2C_HandleTypeDef *hi2c, uint16_t DevAddress, uint8_t *pData, uint16_t Size, uint32_t Timeout);
+                result = HAL_I2C_Master_Transmit(hi2c1,
+                                                 slave_address,
+                                                 p_tx_buffer,
+                                                 (uint16_t)tx_buffer_size,
+                                                 timeout);
+        }
+        
+        if ((HAL_OK == result) && (is_rx_operation)) {
+                // RX operation
+                // HAL_StatusTypeDef HAL_I2C_Master_Receive(I2C_HandleTypeDef *hi2c, uint16_t DevAddress, uint8_t *pData, uint16_t Size, uint32_t Timeout);
+                result = HAL_I2C_Master_Receive(hi2c1,
+                                                slave_address,
+                                                p_rx_buffer,
+                                                rx_buffer_size,
+                                                timeout);
+        }
+        
+        return result;
+}
 /* USER CODE END 0 */
 
 /**
@@ -123,9 +169,9 @@ int main(void)
   MX_ADC1_Init();
   MX_USB_DEVICE_Init();
   MX_IWDG_Init();
-//  MX_SPI1_Init();
+  MX_SPI1_Init();
   MX_I2C1_Init();
-
+  MX_I2C3_Init();
   /* USER CODE BEGIN 2 */
   HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
   
@@ -408,6 +454,40 @@ static void MX_I2C1_Init(void)
   /* USER CODE BEGIN I2C1_Init 2 */
 
   /* USER CODE END I2C1_Init 2 */
+
+}
+
+/**
+  * @brief I2C3 Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_I2C3_Init(void)
+{
+
+  /* USER CODE BEGIN I2C3_Init 0 */
+
+  /* USER CODE END I2C3_Init 0 */
+
+  /* USER CODE BEGIN I2C3_Init 1 */
+
+  /* USER CODE END I2C3_Init 1 */
+  hi2c3.Instance = I2C3;
+  hi2c3.Init.ClockSpeed = 100000;
+  hi2c3.Init.DutyCycle = I2C_DUTYCYCLE_2;
+  hi2c3.Init.OwnAddress1 = 0;
+  hi2c3.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+  hi2c3.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+  hi2c3.Init.OwnAddress2 = 0;
+  hi2c3.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+  hi2c3.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+  if (HAL_I2C_Init(&hi2c3) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN I2C3_Init 2 */
+
+  /* USER CODE END I2C3_Init 2 */
 
 }
 
