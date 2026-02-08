@@ -57,6 +57,8 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define Calibrate_Pin GPIO_PIN_13
+#define Calibrate_GPIO_Port GPIOC
 #define Throttle_1_Pin GPIO_PIN_0
 #define Throttle_1_GPIO_Port GPIOA
 #define Throttle_2_Pin GPIO_PIN_1
@@ -81,6 +83,8 @@ void Error_Handler(void);
 #define Toggle2_UP_GPIO_Port GPIOB
 #define Toggle2_DOWN_Pin GPIO_PIN_10
 #define Toggle2_DOWN_GPIO_Port GPIOB
+#define Status_LED_Pin GPIO_PIN_9
+#define Status_LED_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 

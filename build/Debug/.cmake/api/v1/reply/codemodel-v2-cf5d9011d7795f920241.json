@@ -62,21 +62,21 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "AVjoy3::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-AVjoy3-Debug-b0d8694f88f366a48ef7.json",
+					"jsonFile" : "target-AVjoy3-Debug-eab2f93e9f3ca80b8edf.json",
 					"name" : "AVjoy3",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 1,
 					"id" : "STM32_Drivers::@768a070a0fe75716b479",
-					"jsonFile" : "target-STM32_Drivers-Debug-bb9c210601bdaaf91ed4.json",
+					"jsonFile" : "target-STM32_Drivers-Debug-1014ae1f6f16171e9ce8.json",
 					"name" : "STM32_Drivers",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 1,
 					"id" : "USB_Device_Library::@768a070a0fe75716b479",
-					"jsonFile" : "target-USB_Device_Library-Debug-05660ecfec239535ded5.json",
+					"jsonFile" : "target-USB_Device_Library-Debug-6603ecd6db1fae17b1de.json",
 					"name" : "USB_Device_Library",
 					"projectIndex" : 0
 				}

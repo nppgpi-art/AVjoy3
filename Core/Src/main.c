@@ -22,6 +22,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdbool.h>
 #include "usbd_custom_hid_if.h"
 #include "as5600.h"
 /* USER CODE END Includes */
@@ -64,6 +65,8 @@ IWDG_HandleTypeDef hiwdg;
 
 SPI_HandleTypeDef hspi1;
 
+TIM_HandleTypeDef htim2;
+
 /* USER CODE BEGIN PV */
 //volatile myInReportStruct DataToUSBhost;
 volatile uint8_t adc_conv_done;
@@ -84,23 +87,24 @@ static void MX_IWDG_Init(void);
 static void MX_SPI1_Init(void);
 static void MX_I2C1_Init(void);
 static void MX_I2C3_Init(void);
+static void MX_TIM2_Init(void);
 /* USER CODE BEGIN PFP */
 
  
-uint32_t const _my_i2c1_xfer (uint8_t    const slave_address,
+uint32_t _my_i2c1_xfer (uint8_t    const slave_address,
                            uint8_t    const * const p_tx_buffer,
                            size_t     const tx_buffer_size,
                            uint8_t *  const p_rx_buffer,
                            size_t     const rx_buffer_size);
 
-pf_i2c_xfer_as5600_t my_i2c_xfer;
+
 
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
-uint32_t const _my_i2c1_xfer (uint8_t    const slave_address,
+uint32_t _my_i2c1_xfer (uint8_t    const slave_address,
                            uint8_t    const * const p_tx_buffer,
                            size_t     const tx_buffer_size,
                            uint8_t *  const p_rx_buffer,
@@ -152,7 +156,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-  as5600_error_t result;
+  as5600_error_t result5600;
 	//uint8_t spi1_transmit_buf[2];
   /* USER CODE END 1 */
 
@@ -181,10 +185,11 @@ int main(void)
   MX_SPI1_Init();
   MX_I2C1_Init();
   MX_I2C3_Init();
+  MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
   HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_raw_data, ADC_CHANNELS_NUM);
-  pf_i2c_xfer_as5600_t
-  result = as5600_init( (pf_i2c_xfer_as5600_t) _my_i2c1_xfer);
+ 
+  result5600 = as5600_init( _my_i2c1_xfer);
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -194,6 +199,8 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    HAL_TIM_Base_Start(&htim2);
+
   	// Button read
 	  if (HAL_GPIO_ReadPin(Killsw_GPIO_Port, Killsw_Pin) == GPIO_PIN_SET) {
 		  DataToUSBhost.Buttons |= BUTTON_KILLSW;
@@ -568,6 +575,51 @@ static void MX_SPI1_Init(void)
 }
 
 /**
+  * @brief TIM2 Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_TIM2_Init(void)
+{
+
+  /* USER CODE BEGIN TIM2_Init 0 */
+
+  /* USER CODE END TIM2_Init 0 */
+
+  TIM_ClockConfigTypeDef sClockSourceConfig = {0};
+  TIM_MasterConfigTypeDef sMasterConfig = {0};
+
+  /* USER CODE BEGIN TIM2_Init 1 */
+
+  /* USER CODE END TIM2_Init 1 */
+  htim2.Instance = TIM2;
+  htim2.Init.Prescaler = 839;
+  htim2.Init.CounterMode = TIM_COUNTERMODE_UP;
+  htim2.Init.Period = 100000;
+  htim2.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
+  htim2.Init.AutoReloadPreload = TIM_AUTORELOAD_PRELOAD_ENABLE;
+  if (HAL_TIM_Base_Init(&htim2) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  sClockSourceConfig.ClockSource = TIM_CLOCKSOURCE_INTERNAL;
+  if (HAL_TIM_ConfigClockSource(&htim2, &sClockSourceConfig) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  sMasterConfig.MasterOutputTrigger = TIM_TRGO_RESET;
+  sMasterConfig.MasterSlaveMode = TIM_MASTERSLAVEMODE_DISABLE;
+  if (HAL_TIMEx_MasterConfigSynchronization(&htim2, &sMasterConfig) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN TIM2_Init 2 */
+  HAL_NVIC_EnableIRQ(TIM2_IRQn);
+  /* USER CODE END TIM2_Init 2 */
+
+}
+
+/**
   * Enable DMA controller clock
   */
 static void MX_DMA_Init(void)
@@ -596,12 +648,22 @@ static void MX_GPIO_Init(void)
   /* USER CODE END MX_GPIO_Init_1 */
 
   /* GPIO Ports Clock Enable */
+  __HAL_RCC_GPIOC_CLK_ENABLE();
   __HAL_RCC_GPIOH_CLK_ENABLE();
   __HAL_RCC_GPIOA_CLK_ENABLE();
   __HAL_RCC_GPIOB_CLK_ENABLE();
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOA, GPIO_PIN_15, GPIO_PIN_RESET);
+
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(Status_LED_GPIO_Port, Status_LED_Pin, GPIO_PIN_RESET);
+
+  /*Configure GPIO pin : Calibrate_Pin */
+  GPIO_InitStruct.Pin = Calibrate_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
+  HAL_GPIO_Init(Calibrate_GPIO_Port, &GPIO_InitStruct);
 
   /*Configure GPIO pin : Button1_Pin */
   GPIO_InitStruct.Pin = Button1_Pin;
@@ -621,6 +683,13 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+
+  /*Configure GPIO pin : Status_LED_Pin */
+  GPIO_InitStruct.Pin = Status_LED_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_OD;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(Status_LED_GPIO_Port, &GPIO_InitStruct);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 
